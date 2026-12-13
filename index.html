@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorting Algorithm Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Sorting Algorithm Visualizer</h1>
+    <p class="subtitle">Watch how bubble, selection, insertion, quick and merge sort rearrange numbers, step by step.</p>
+
+    <section class="controls">
+      <label>Algorithm
+        <select id="algorithm">
+          <option value="bubble">Bubble Sort</option>
+          <option value="selection">Selection Sort</option>
+          <option value="insertion">Insertion Sort</option>
+          <option value="quick">Quick Sort</option>
+          <option value="merge">Merge Sort</option>
+        </select>
+      </label>
+      <label>Array size: <span id="size-value">20</span>
+        <input type="range" id="size" min="5" max="60" value="20">
+      </label>
+      <label>Speed
+        <input type="range" id="speed" min="1" max="100" value="60">
+      </label>
+      <button id="new-array" class="secondary">New Array</button>
+      <button id="shuffle" class="secondary">Shuffle</button>
+      <button id="start">Start</button>
+      <button id="stop" class="secondary" disabled>Stop</button>
+    </section>
+
+    <div id="bars" aria-label="Array bars"></div>
+
+    <div class="legend">
+      <span><i class="dot blue"></i>Unsorted</span>
+      <span><i class="dot yellow"></i>Comparing</span>
+      <span><i class="dot red"></i>Swapped / written</span>
+      <span><i class="dot green"></i>Sorted</span>
+    </div>
+
+    <p id="status" class="status" aria-live="polite"></p>
+
+    <section class="stats">
+      <div class="stat">Comparisons<span id="comparisons">0</span></div>
+      <div class="stat">Swaps<span id="swaps">0</span></div>
+      <div class="stat">Writes<span id="writes">0</span></div>
+    </section>
+
+    <section id="info" class="info"></section>
+  </main>
+
+  <script src="algorithms.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
