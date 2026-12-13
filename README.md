@@ -2,7 +2,7 @@
 
 An interactive web app that shows how **Bubble Sort**, **Selection Sort**, **Insertion Sort**, **Quick Sort** and **Merge Sort** rearrange numbers, one step at a time.
 
-**Live demo:** https://amaankhan29.github.io/sorting-visualizer/
+**Live demo:** https://AmaanKhan29.github.io/sorting-visualizer/
 
 ## Features
 
